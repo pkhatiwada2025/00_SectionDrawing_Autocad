@@ -1,0 +1,44 @@
+# Python junk
+__pycache__/
+*.py[cod]
+*$py.class
+
+# AutoCAD junk
+*.bak
+*.dwl
+*.dwl2
+*.err
+*.dwg
+*.scr
+
+build/
+dist/
+*.spec
+*.exe
+
+# VS Code settings (optional, usually personal)
+.vscode/
+
+outputs/
+*.png
+*.pdf
+*.jpg
+
+# Excel temporary files
+~$*.xlsx
+
+# --- LaTeX Junk (z_LatexFiles) ---
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.synctex.gz
+*.out
+*.toc
+*.bbl
+*.blg
+
+
+# (Optional) If you don't want to track the Output Drawings
+# *.dwg
+# *.dxf
